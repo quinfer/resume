@@ -1,54 +1,43 @@
 ```{r}
-#| label: part-tbl-grants-selected
-#| tbl-cap: "Major Research Grants (Selected)"
+#| label: part-grants-selected
 #| results: asis
+
+library(dplyr)
+library(stringr)
+
+format_grant_source <- function(source) {
+  source %>%
+    str_replace_all(fixed("(Department of the Economy NI)"), "DfE NI") %>%
+    str_replace_all(fixed("(UKFin+/EPSRC)"), "UKFin+")
+}
+
+format_grant_period <- function(start, end) {
+  if (is.na(end) || end == "") {
+    as.character(start)
+  } else {
+    paste0(start, "–", end)
+  }
+}
+
 grants_selected <- read.csv("../data/Grant_income.csv", check.names = FALSE) %>%
   filter(Type == "Research") %>%
   arrange(desc(Amount)) %>%
   slice_head(n = 5) %>%
   mutate(
-    Period = ifelse(End == "" | is.na(End),
-                    as.character(Start),
-                    paste0(Start, "-", End)),
+    Source = format_grant_source(Source),
+    Period = mapply(format_grant_period, Start, End),
     Amount = scales::comma(Amount, prefix = "£"),
-    Source = str_replace_all(Source, fixed("(Department of the Economy NI)"), "DfE NI"),
-    Source = str_replace_all(Source, fixed("(UKFin+/EPSRC)"), "UKFin+"),
     Title = str_replace_all(Title, "–", "-")
-  ) %>%
-  select(Source, `My Role`, Period, Title, Amount)
+  )
 
-if (knitr::is_latex_output()) {
-  cat("\\Needspace{14\\baselineskip}\n")
-  grants_selected %>%
-    knitr::kable(
-      col.names = c("Funder", "Role", "Years", "Project", "Costs"),
-      align = c("l", "l", "c", "l", "r"),
-      format = "latex",
-      booktabs = TRUE,
-      escape = TRUE
-    ) %>%
-    kableExtra::kable_styling(
-      font_size = 8.5,
-      latex_options = "hold_position"
-    ) %>%
-    kableExtra::column_spec(1, width = "2.0cm") %>%
-    kableExtra::column_spec(2, width = "1.0cm") %>%
-    kableExtra::column_spec(3, width = "1.8cm") %>%
-    kableExtra::column_spec(4, width = "6.4cm") %>%
-    kableExtra::column_spec(5, width = "1.5cm")
-} else {
-  grants_selected %>%
-    knitr::kable(
-      col.names = c("Funder", "Role", "Years", "Project", "Costs"),
-      align = c("l", "l", "l", "l", "r"),
-      format = "pipe",
-      escape = FALSE
-    ) %>%
-    kableExtra::kable_styling(
-      bootstrap_options = c("striped", "hover"),
-      full_width = TRUE,
-      position = "left"
-    ) %>%
-    kableExtra::column_spec(4, width = "40em")
+for (i in seq_len(nrow(grants_selected))) {
+  cat(sprintf(
+    "- **%s** (%s, %s) — %s — **%s**\n",
+    grants_selected$Source[i],
+    grants_selected$`My Role`[i],
+    grants_selected$Period[i],
+    grants_selected$Title[i],
+    grants_selected$Amount[i]
+  ))
 }
 ```
