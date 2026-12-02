@@ -87,7 +87,7 @@ Before entering academia, Barry worked as a Liquidity Manager at Henderson Globa
 
 ## Recent Teaching Innovations (Ulster University)
 
-- **Programme Lead**, MiniMBA in FinTech and Responsible Data Science, Magee Campus (DfE-sponsored). The inaugural 2026 cohort included a Compare NI FinTech Scholarship winner. [Current programme details](https://www.ulster.ac.uk/funded-postgrad-places/mini-mba-fintech).
+- **Programme Lead**, Mini MBA in FinTech and Responsible AI, Magee Campus (DfE-sponsored). The inaugural 2026 cohort included a Compare NI FinTech Scholarship winner. [Current programme details](https://www.ulster.ac.uk/funded-postgrad-places/mini-mba-fintech).
 - **Co-founder and Chair** (with Veronica Zhang and Edwin Koenck), Trading and Investment Group (£100K alumni philanthropic fund; in partnership with Innovation Ulster Ltd; launched in 2026).
 - **Open textbook**, *Statistical Science for Finance: Rigorous Methods for Technology-Enabled Markets* — companion resource for FIN306 Financial Data Science ([financialdatascience.co.uk](https://financialdatascience.co.uk/)).
 - **Teaching software**, [TickLab](https://www.ticklab.co.uk) — web-based trading simulation for market microstructure and classroom trading dynamics.
