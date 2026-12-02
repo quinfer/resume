@@ -1,4 +1,4 @@
-- Teaching Fellow of the Higher Education Authority (2012).
+- Fellow of the Higher Education Academy.
 - QUB Teaching Award (2016).
 - 1st place, CFA European Quantitative Finance Awards (2018).
 - EEECS Scholarship for AI MSc (2023).
