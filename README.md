@@ -1,166 +1,34 @@
-# Prof. Barry Quinn - Resume Website
+# Professor Barry Quinn
 
-This repository contains Prof. Barry Quinn's CV website and source files. The **complete CV** (`index.qmd`) is the canonical published version.
+[Complete CV](https://quinfer.github.io/resume/) · [Download PDF](https://quinfer.github.io/resume/index.pdf) · [Biographies](bios.md) · [Personal website](https://www.quinference.com/)
 
-## 🌐 Website
-The main resume website is generated from `index.qmd` and provides access to all CV versions.
+This repository publishes the complete curriculum vitae of Barry Quinn, Professor of Finance and Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology.
 
-**Live Website**: Open `index.html` in a browser after building.
+## Source files
 
-## 📄 CV Versions
+The reviewed publishing copy is maintained from a separate research programme. Changes to roles, publications, awards or qualifications should be reconciled there first. The programme’s local sync previews a list of named files and applies only the reviewed changes. The personal site and other profiles are updated separately.
 
-| File | Purpose | Published |
-|------|---------|-----------|
-| `index.qmd` | **Complete CV / website** | Yes (HTML + Typst PDF) |
-| `cv_academic.qmd` | Academic extract | No (build with `--all`) |
-| `cv_industry.qmd` | Industry extract | No (build with `--all`) |
-| `cv_grants.qmd` | Grants extract | No (build with `--all`) |
+| Location | Purpose |
+|---|---|
+| [Full CV](src/index.qmd) | Website and downloadable PDF |
+| [Shared sections](sections/README.md) | Contact details, publication lists, experience, service and supervision |
+| [Totals](sections/_profile_totals.qmd) | Calculates publication, supervision and project figures from public lists and grant data |
+| [Grants](data/Grant_income.csv) and [bibliography](data/bqpubs.bib) | Project values and citation metadata |
+| [Academic](src/cv_academic.qmd), [industry](src/cv_industry.qmd) and [grants](src/cv_grants.qmd) | Tailored extracts for local use |
+| `assets/` | HTML template, stylesheet and portrait |
+| `dist/` | Local build output for comparison with the served files |
 
-## 🔧 Building the CVs
+## Building locally
 
-### Quick Build (Choose your preferred method)
+Use Python 3, Quarto, R and the tidyverse, knitr, rmarkdown, kableExtra and scales packages. The complete PDF uses Typst. Building tailored PDFs also requires LaTeX.
 
-**Python (Recommended)**
-```bash
-python3 scripts/build_cvs.py          # Complete CV only
-python3 scripts/build_cvs.py --all    # Include tailored extracts
+```sh
+python3 scripts/build_cvs.py         # Complete CV in dist/
+python3 scripts/build_cvs.py --all   # Include all three tailored extracts
+python3 scripts/dev_build.py index   # Quick HTML preview
+python3 scripts/deploy_local.py      # Rebuild the complete CV and refresh root copies
 ```
 
-**Bash**
-```bash
-./scripts/build_all_cvs.sh
-```
+For a release, check the displayed website, the PDF download, publication counts, project totals and contact links. The public build removes the optional extracts from `dist/`. GitHub Pages publishes the generated files at the root of main. The [release checks](.github/workflows/publish.yml) compare those copies with `dist/` and check for accidental inclusion of private material. A manual run also tests the Quarto build. Review the diff before pushing, as the automated checks run after the files are public.
 
-### Manual Build
-```bash
-# Build individual versions (from project root)
-quarto render src/index.qmd --output-dir dist
-quarto render src/cv_academic.qmd --output-dir dist
-quarto render src/cv_industry.qmd --output-dir dist
-quarto render src/cv_grants.qmd --output-dir dist
-```
-
-### Development Builds (Fast HTML-only for testing)
-
-**Quick build all HTML versions**
-```bash
-python3 scripts/dev_build.py
-```
-
-**Build specific file for testing**
-```bash
-python3 scripts/dev_build.py index           # Builds src/index.qmd → dist/index.html
-python3 scripts/dev_build.py cv_academic     # Builds src/cv_academic.qmd → dist/cv_academic.html
-```
-
-**Manual development builds**
-```bash
-# Build just HTML for quick preview
-quarto render src/index.qmd --to html --output-dir dist
-
-# Build specific version to PDF
-quarto render src/cv_academic.qmd --to pdf --output-dir dist
-```
-
-## 📁 File Structure
-
-```
-resume/
-├── src/                   # Source files
-│   ├── index.qmd          # Main resume website
-│   ├── cv_academic.qmd    # Academic version (4 pages)
-│   ├── cv_industry.qmd    # Industry version (2 pages)
-│   └── cv_grants.qmd      # Grant application version (5 pages)
-├── scripts/               # Build automation
-│   ├── build_cvs.py       # Main build script (Python)
-│   ├── build_all_cvs.sh   # Build script (Bash)
-│   ├── dev_build.py       # Development build script (HTML only)
-│   └── deploy_local.py    # GitHub Pages local deployment
-├── assets/                # Templates and styling
-│   ├── custom-template.html
-│   ├── custom-styles.css
-│   └── img/
-│       └── head_shot.png
-├── data/                  # Data files
-│   ├── bqpubs.bib         # Bibliography
-│   └── Grant_income.csv   # Grant data
-├── dist/                  # Generated outputs (HTML, PDF, assets)
-│   ├── index.html         # Built website
-│   ├── *.pdf              # All PDF versions
-│   └── *_files/           # Quarto generated assets
-├── .github/workflows/     # GitHub Actions
-│   └── publish.yml        # Auto-deploy to GitHub Pages
-├── archive/               # Old/unused files
-├── index.html             # GitHub Pages file (copied by deploy script)
-├── index_files/           # GitHub Pages assets (copied by deploy script)
-├── README.md              # This file
-└── .gitignore            # Git ignore patterns
-```
-
-## 🎯 Usage Guidelines
-
-Share the website link or **`index.pdf`** — the complete CV covers research, teaching, grants, and service.
-
-Tailored extracts (`cv_academic`, `cv_industry`, `cv_grants`) remain in `src/` for internal use. Build locally with `python3 scripts/build_cvs.py --all` when needed.
-
-## 🔄 Development Workflow
-
-### For Quick Edits and Testing
-1. Edit the relevant `.qmd` file(s) in `src/`
-2. Run `python3 scripts/dev_build.py` for fast HTML preview
-3. Open `dist/index.html` in browser to review changes
-4. Iterate until satisfied
-
-### For Final Production Build
-1. Run `python3 scripts/build_cvs.py` to generate the website and `index.pdf` (Typst)
-2. Test the download link on the website
-3. Commit and push changes
-
-### Typical Development Session
-```bash
-# Edit files in your editor (src/*.qmd)
-# Quick test build
-python3 scripts/dev_build.py index
-
-# Preview in browser
-open dist/index.html
-
-# Final build when ready
-python3 scripts/build_cvs.py
-```
-
-## 🌐 GitHub Pages Deployment
-
-### Automatic Deployment (Recommended)
-The repository includes GitHub Actions that automatically build and deploy to GitHub Pages on every push to main branch. The workflow:
-1. Builds the complete CV using our Python build system
-2. Deploys the `dist/` folder contents to GitHub Pages
-
-### Manual Local Deployment
-For local GitHub Pages testing or manual deployment:
-
-```bash
-# Build and copy files to root directory for GitHub Pages
-python3 scripts/deploy_local.py
-```
-
-This script:
-- Builds the complete CV website
-- Copies `index.html`, `index_files/`, `img/`, and `index.pdf` to root directory
-- Removes previously published variant CV files from the root directory
-
-## 📋 Dependencies
-
-- **Quarto** (includes R runtime for executing R code blocks)
-- **Python 3** (for build scripts)
-- **Typst** (for the complete CV PDF; bundled with Quarto 1.4+)
-- **LaTeX distribution** (only needed for optional variant PDFs via `--all`)
-
-**R Packages** (automatically managed by Quarto):
-- `tidyverse`, `knitr`, `kableExtra` (loaded in .qmd files as needed)
-
-## 📞 Contact
-
-Prof. Barry Quinn  
-Email: b.quinn1@ulster.ac.uk  
-GitHub: [quinfer](https://github.com/quinfer)
+Contact [Barry Quinn](mailto:b.quinn1@ulster.ac.uk) · [ORCID](https://orcid.org/0000-0002-8637-9060) · [GitHub](https://github.com/quinfer)

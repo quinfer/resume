@@ -1,91 +1,35 @@
-# Barry Quinn – Standardised Bios & Distribution Guide
+# Barry Quinn
 
-This document contains standardised versions of Barry Quinn’s professional bio, structured for consistency across platforms.  
-Always update the **Long Bio** first (master version), then cascade edits to the Medium and Short versions.  
+## One line
 
----
+Barry Quinn is a Chartered Statistician who studies how people use evidence to make financial decisions.
 
-## Taglines (One-liners)
+## Short biography
 
-- **Academic emphasis**:  
-  *Chartered Statistician treating econometrics as an applied statistical science—building careful, testable evidence for finance.*  
+Barry Quinn is Professor of Finance and Financial Technology at Ulster University and Director of the Centre for Finance and Responsible Technology. A Chartered Statistician, he studies financial risk, market integrity and regulatory compliance.
 
-- **Interdisciplinary impact**:  
-  *Director, Centre for Finance and Responsible Technology—applying statistical learning to markets, risk, and evidence for regulation.*  
+## Speaker introduction
 
-- **Teaching & collaboration**:  
-  *Educator and collaborator bridging finance, computing, and applied statistics—with rigour, reproducibility, and intellectual humility.*  
+Barry Quinn is Professor of Finance and Financial Technology at Ulster University Business School, where he directs the Centre for Finance and Responsible Technology. A Chartered Statistician, he studies how to test the evidence behind financial decisions. His work ranges from detecting unusual trading patterns to assessing how reliably software can interpret investment rules. Before entering academia, he worked as a Liquidity Manager at Henderson Global Investors in London.
 
----
+## Medium biography
 
-## Overarching research interest (choose a one-liner)
+Barry Quinn is Professor of Finance and Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology. A Chartered Statistician, he studies how financial institutions and regulators can assess the evidence behind a decision.
 
-- **Option A (broad, accurate, non-buzzy)**:  
-  *Applied statistical learning for financial markets, risk, and evidence-based regulation.*  
+His research combines econometrics and statistical learning. He works with industry and policy partners on questions such as how to detect unusual trading activity, how to measure financial risk and when a person should review a model’s output. In a UKFin+ study with Funds Axis, his team compared six AI systems on their ability to interpret investment fund classification rules.
 
-- **Option B (emphasises humility and uncertainty)**:  
-  *Stress-tested, transparent evidence for financial decision-making under uncertainty and regulation.*  
+Before entering academia, Barry worked as a Liquidity Manager at Henderson Global Investors in London. He holds a PhD in Finance and an MSc in Artificial Intelligence from Queen’s University Belfast. He teaches quantitative finance, econometrics and financial data science.
 
-- **Option C (centred on “responsible technology”)**:  
-  *Responsible data-driven methods for finance: from inference and measurement to auditable algorithms.*  
+## Long biography
 
----
+Barry Quinn is Professor of Finance and Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology. His research asks how people can judge whether a financial model provides enough evidence to act.
 
-## Short Bio (≤280 chars)
+As a Chartered Statistician, Barry approaches econometrics as an applied statistical science. He studies how analysts measure risk, how they detect unusual trading patterns and how they can distinguish a change in behaviour from a change in the data. His work combines statistical learning with econometric methods. He is particularly interested in what happens when the conditions in which a model is used differ from those in which it was developed.
 
-For GitHub, Twitter/X, bylines, speaker intros.
+Barry works with firms and policy partners on the practical decisions these questions raise. In a UKFin+ feasibility study with Funds Axis, his team compared six AI systems on 36 investment fund classification rules. The team developed a framework for deciding when a person should review a system’s interpretation. Follow-on research examines how analysts can trace interpretations back to the relevant provisions of the Financial Conduct Authority Handbook.
 
-```text
-Prof. Barry Quinn is Professor of Finance at Ulster University and Director of the Centre for Finance and Responsible Technology. A Chartered Statistician, he treats econometrics as applied statistical science for markets, risk, and evidence for regulation.
-```
+At Ulster, Barry teaches quantitative finance, econometrics and financial data science. His students work with market data and trading simulations to examine how assumptions, incentives and uncertainty affect decisions. He is co-founder and Chair of the Trading and Investment Group at Ulster University Business School. He previously co-founded the Queen’s Student Managed Fund.
 
----
+Before entering academia, Barry worked as a Liquidity Manager at Henderson Global Investors in London. He holds a PhD in Finance and an MSc in Artificial Intelligence from Queen’s University Belfast, and an MSc in Quantitative Finance from RMIT University Melbourne. The Royal Statistical Society awarded him the Advanced Data Science Professional credential in 2023.
 
-## Medium Bio (~150–180 words)
-
-For LinkedIn, RSS directory, conference profiles.
-
-Professor Barry Quinn is Professor of Finance & Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology. A Chartered Statistician, he treats econometrics as an applied statistical science: making assumptions explicit, quantifying uncertainty, and stress-testing results before drawing conclusions. His work sits at the intersection of finance, statistical learning, and responsible use of algorithms, with an emphasis on transparent methods that can be explained and audited.
-
-He works with industry and policy partners on practical problems in markets, risk, and compliance—aiming to reduce avoidable complexity and improve decision-making with evidence that is reproducible and fit for purpose. Before academia, Barry worked as a Liquidity Manager at Henderson Global Investors (now part of Janus Henderson Investors), experience that continues to shape his focus on operational realism. He holds a PhD in Finance and an MSc in Artificial Intelligence.
-
----
-
-## Long Bio (~300–350 words)
-
-For Ulster Pure, ORCID, personal CV/resume site, grant applications.
-
-Professor Barry Quinn is Professor of Finance & Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology. The Centre’s work is guided by three pillars: statistical rigour and intellectual humility; practical industry relevance; and responsible algorithmic innovation. In practice, that means making assumptions explicit, quantifying uncertainty, stress-testing results, and being clear about limits—so we can say plainly when evidence does (and does not) support a confident conclusion.
-
-Barry is a Chartered Statistician and views econometrics as an applied statistical science. His research integrates econometrics, statistical learning, and computational methods to address problems in financial markets and institutions, risk measurement, and evidence for regulation and compliance. He is particularly interested in approaches that are transparent, reproducible, and auditable, with attention to explainability, bias and fairness risks, validation and controls, and privacy.
-
-The Centre has secured £360K in funded PhD scholarships from the Department of the Economy (NI), including two collaborative doctoral partnerships with local firms (Pytilia and Napier AI). These projects reflect the Centre’s focus on co-developing research with organisations that face real constraints—data quality, operational risk, governance, and regulatory scrutiny—so that results translate into practice rather than staying as prototypes.
-
-Before entering academia, Barry worked as a Liquidity Manager at Henderson Global Investors (now part of Janus Henderson Investors). He holds a PhD in Finance and an MSc in Artificial Intelligence from Queen’s University Belfast. He also holds the Advanced Data Science Professional award from the Royal Statistical Society (2023). He teaches across quantitative finance, econometrics, and AI applications in finance, emphasising ethical practice, reproducibility, and critical thinking.
-
----
-
-Deployment Mapping
-
-| Platform                  | Version to Use           | Notes                                         |
-|---------------------------|-------------------------|-----------------------------------------------|
-| Ulster Pure (academic profile) | Long Bio               | Formal academic narrative. REF-friendly.      |
-| ORCID                     | Long Bio (trimmed if needed) | Focus on research/credentials.                 |
-| RSS Consultants Directory | Medium Bio              | Balanced academic + applied.                   |
-| GitHub                    | Short Bio               | Technical audience, concise keywords.         |
-| Personal résumé site       | Long Bio or Medium Bio  | Long if CV-style; Medium if project hub.      |
-| LinkedIn                  | Medium Bio (About section) + Short tagline as headline | Clear & professional.           |
-| Twitter / X               | Short Bio               | <280 chars, crisp.                             |
-| Conference speaker profiles | Medium Bio            | Organisers typically want 100–150 words.      |
-| Grant applications (UKRI, EU, etc.) | Long Bio (tailored) | Adapt to Vision/Approach/Capability.          |
-
-
-⸻
-
-Workflow for Updates
-	1.	Update the Long Bio whenever roles, titles, or fellowships change.
-	2.	Cascade changes to Medium and Short bios.
-	3.	Ensure key terms are consistent: Finance, applied statistics (econometrics), AI, risk, regulation, responsible technology.
-	4.	Keep quinfer.github.io/resume as the canonical hub link for all profiles.
-
----
+[Full CV](https://quinfer.github.io/resume/) · [Personal website](https://www.quinference.com/) · [ORCID](https://orcid.org/0000-0002-8637-9060)

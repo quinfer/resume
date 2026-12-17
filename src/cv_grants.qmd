@@ -7,6 +7,7 @@ format:
     css: custom-styles.css
   pdf:
     documentclass: article
+    papersize: a4
     geometry:
       - margin=1in
     fontsize: 10pt
@@ -23,13 +24,15 @@ library(tidyverse)
 library(knitr)
 ```
 
+{{< include ../sections/_profile_totals.qmd >}}
+
 # Contact Information
 
 {{< include ../sections/_contact.md >}}
 
 # Research Profile Summary
 
-Professor Barry Quinn is Professor of Finance & Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology. The Centre is guided by three pillars: statistical rigour and intellectual humility; practical industry relevance; and responsible algorithmic innovation.
+Professor Barry Quinn is Professor of Finance and Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology. The Centre is guided by three pillars: statistical rigour and intellectual humility; practical industry relevance; and responsible algorithmic innovation.
 
 Barry is a Chartered Statistician and views econometrics as an applied statistical science. His work combines applied econometrics and causal inference with trustworthy machine learning and computational approaches to address problems in financial markets and institutions, risk measurement, market integrity, and evidence for regulation and compliance. A core aim is to produce analysis that is transparent, reproducible, and auditable, and to keep conclusions proportionate to the strength of the evidence.
 
@@ -39,27 +42,13 @@ Before entering academia, Barry worked as a Liquidity Manager at Henderson Globa
 
 # Education and Professional Qualifications
 
-```{r degrees-grants, results='asis'}
-tribble(
-  ~Degree, ~Institution, ~Year, ~Relevance,
-  "Ph.D. Finance", "Queen's University Belfast", "2012", "Thesis: Cooperative Financial Institutions",
-  "MSc Quantitative Finance", "RMIT University Melbourne", "2006", "Advanced derivatives and risk management",
-  "MSc Artificial Intelligence", "Queen's University Belfast", "2025", "Deep learning, NLP, computer vision",
-  "Advanced Data Science Professional", "Royal Statistical Society", "2023", "Professional recognition in data science",
-  "Chartered Statistician", "Royal Statistical Society", "2019", "Professional statistical expertise",
-  "B.Sc.(Hons) Accounting and Finance", "Queen's University Belfast", "1995", "First Class Honours"
-) |>
-  knitr::kable(
-    col.names = c("Qualification", "Institution", "Year", "Research Relevance"),
-    format = "pipe"
-  )
-```
+{{< include ../sections/_education_core.md >}}
 
 # Research Excellence
 
 ## Publication Record
 
-Seventeen peer-reviewed publications (1 ABS4, 10 ABS3s, and 5 ABS2s in ranked journals, plus one additional journal article), five commissioned research reports, and two statistical software packages.
+The publication record includes `r publication_summary`.
 
 ### Peer-Reviewed Publications
 
@@ -68,6 +57,10 @@ Seventeen peer-reviewed publications (1 ABS4, 10 ABS3s, and 5 ABS2s in ranked jo
 ### Software Publications
 
 {{< include ../sections/_software_publications.md >}}
+
+### Commissioned Research Reports
+
+{{< include ../sections/_research_reports.md >}}
 
 ### Working Papers and Under Review
 
@@ -79,7 +72,7 @@ Seventeen peer-reviewed publications (1 ABS4, 10 ABS3s, and 5 ABS2s in ranked jo
 
 {{< include ../sections/_grants_total.qmd >}}
 
-**Industry Leverage**: Strong track record of industry co-funding and partnerships, including collaborative doctoral partnerships with local firms.  
+The totals cover the recorded projects. Industry co-funding and philanthropic donations are excluded.
 
 # Research Impact and Knowledge Transfer
 
@@ -112,7 +105,7 @@ Seventeen peer-reviewed publications (1 ABS4, 10 ABS3s, and 5 ABS2s in ranked jo
 
 ## International Research Network
 
-- **Visiting PhD Supervisors**: Students from China (SYSU), Ireland (UCD), France (UPEC Paris).
+- **Visiting doctoral researchers** from Sun Yat-sen University in China and University College Dublin in Ireland.
 - **International Collaborations**: Active research partnerships across Europe, Asia, and North America.
 - **Conference Presentations**: Regular invited speaker at major international conferences — see below.
 
@@ -132,7 +125,7 @@ Seventeen peer-reviewed publications (1 ABS4, 10 ABS3s, and 5 ABS2s in ranked jo
 ## Research Facilities
 
 - **Queen's Business School Remote Analytics Lab Platform** (Lead Developer, 2021–2024).
-- **Finance and AI Research Lab** (Co-director, 2022–2024).
+- **Finance and AI Research Lab** (Co-founder, 2022–2024).
 - **Ulster University Centre for Finance and Responsible Technology** (Director, September 2025–present).
 
 ## Training and Capacity Building
@@ -172,4 +165,4 @@ Seventeen peer-reviewed publications (1 ABS4, 10 ABS3s, and 5 ABS2s in ranked jo
 
 ---
 
-**Research Philosophy**: Bridging cutting-edge quantitative methods with practical financial applications, maintaining statistical rigour while ensuring real-world relevance and regulatory compliance.
+I work with industry and policy partners to test how well financial models perform, where their assumptions fail and when practitioners need to exercise judgement.

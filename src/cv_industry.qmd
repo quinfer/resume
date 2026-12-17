@@ -1,176 +1,83 @@
 ---
 title: "Prof. Barry Quinn"
-subtitle: "Finance Leader | AI & Data Science Expert"
+subtitle: "Professor of Finance and Financial Technology"
 format:
   html:
     template: ../assets/custom-template.html
     css: custom-styles.css
   pdf:
     documentclass: article
+    papersize: a4
     geometry:
       - margin=0.75in
-    fontsize: 11pt
+    fontsize: 10pt
     linkcolor: blue
     urlcolor: blue
 bibliography: ../data/bqpubs.bib
 ---
 
 ```{r}
-#| label: setup 
+#| label: setup
 #| include: FALSE
 knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE, cache = FALSE)
 library(tidyverse)
 library(knitr)
 ```
 
+{{< include ../sections/_profile_totals.qmd >}}
+
 # Contact Information
 
-**Prof. Barry Quinn** | Professor of Finance & Financial Technology  
-📧 b.quinn1@ulster.ac.uk | 🔗 [GitHub: quinfer](https://github.com/quinfer) | 🆔 [ORCID: 0000-0002-8637-9060](https://orcid.org/0000-0002-8637-9060)  
-📍 Ulster University Business School, Belfast, N. Ireland
+{{< include ../sections/_contact.md >}}
 
----
+[GitHub](https://github.com/quinfer) · [Complete CV](https://quinfer.github.io/resume/)
 
 # Executive Summary
 
-Professor Barry Quinn is Professor of Finance & Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology. The Centre is guided by three pillars: statistical rigour and intellectual humility; practical industry relevance; and responsible algorithmic innovation.
+Barry Quinn is Professor of Finance and Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology. A Chartered Statistician, he works with firms and policy partners on financial risk, model evaluation and regulatory compliance.
 
-Barry is a Chartered Statistician and views econometrics as an applied statistical science. He focuses on decision-relevant evidence for markets, risk, and compliance—making assumptions explicit, quantifying uncertainty, and stress-testing results before drawing conclusions. He values methods that are transparent, reproducible, and auditable in real operational settings.
+Before entering academia he worked as a Liquidity Manager at Henderson Global Investors in London. His research asks how analysts can tell when a model is reliable enough to inform a decision and when a person needs to review the evidence.
 
-Before entering academia, Barry worked in financial markets, specialising in currency trading and liquidity management. He holds a PhD in Finance and an MSc in Artificial Intelligence from Queen's University Belfast, and works with external partners to ensure that research translates into robust practice rather than prototypes.
+## Areas of Work
 
-**Core Value Proposition:**
-- **Industry Experience**: Former currency trader and liquidity manager at Janus Henderson Investors
-- **Academic Excellence**: 17 peer-reviewed publications, Chartered Statistician
-- **Technology Leadership**: AI/ML expert with MSc in Artificial Intelligence
-- **Business Impact**: approximately £1.18M in direct research awards as PI or Co-I, across 13 projects, with additional leverage through industry partnerships and collaborative doctoral partnerships with local firms
-
----
-
-# Key Expertise & Skills
-
-## Technical Competencies
-- **Econometrics as applied statistical science**: explicit assumptions, uncertainty quantification, stress-testing
-- **Financial statistical learning**: time-series ML, anomaly detection, decision support for markets and trading
-- **Causal analysis**: causal inference and causal ML for evaluation and decision-making under uncertainty
-- **Risk analytics**: tail risk, stress testing, scenario analysis
-- **Reproducible data science**: ETL, feature engineering, and governance for models used in operational contexts
-- **Programming**: R, Python, statistical software development
-
-## Business Applications
-- **Risk Management**: Systemic risk assessment, VaR modeling, stress testing
-- **Regulatory Compliance**: AI-driven compliance solutions, computational approaches to financial regulation
-- **Trading & Markets**: Currency trading, liquidity management, market microstructure
-- **Strategic Analytics**: ESG analytics, performance measurement, scenario analysis
-
----
+- **Investment management compliance** — testing how accurately software interprets financial rules and identifying decisions that require human review.
+- **Markets and risk** — stress testing, tail risk, surveillance and anomaly detection in financial time series.
+- **Policy evaluation** — estimating how interventions affect firms and whether effects vary across groups.
+- **Analytical practice** — building reproducible workflows in R and Python and documenting assumptions for model review.
 
 # Professional Experience
 
-```{r}
-employment_industry <- tribble(
-  ~Period, ~Role, ~Organization, ~Key_Achievements,
-  "September 2025-Present", "Director, Centre for Finance and Responsible Technology", "Ulster University", "Established Centre with £360K DfE NI PhD scholarship funding",
-  "2024-Present", "Professor of Finance & Financial Technology", "Ulster University", "Research leadership in finance, AI, and responsible technology",
-  "2020-2024", "Senior Lecturer", "Queen's University Belfast", "Led research portfolio spanning 10+ industry partnerships and multiple KTPs",
-  "2010-2020", "Lecturer & Programme Director", "Queen's University Belfast", "Built MSc Quantitative Finance programme",
-  "1998-2004", "Currency Trader & Liquidity Manager", "Janus Henderson Investors", "Managed multi-million GBP trading book"
-) |>
-  knitr::kable(
-    col.names = c("Period", "Role", "Organization", "Key Impact"),
-    format = "pipe"
-  )
-```
+{{< include ../sections/_employment_academic.md >}}
 
-# Business Impact & Industry Partnerships
+# Projects with Industry and Public Partners
 
-## Recent Major Projects
+- **Investment management compliance.** Led a £100,000 UKFin+ feasibility study with Funds Axis (2024–2025) comparing six AI architectures on investment management rules. Follow-on research examines how to link automated interpretations to their sources in the FCA Handbook. [Case study](https://ukfin.network/feasibility-project-leveraging-artificial-intelligence-to-enhance-and-understand-regulatory-compliance-in-the-investment-management-industry/)
+- **Doctoral research.** The Department for the Economy in Northern Ireland funded three PhD scholarships (£360,000) in 2025, including collaborative doctoral partnerships with Pytilia and Napier AI.
+- **SME adoption of AI.** Academic co-lead on InterTradeIreland’s study of how firms across Ireland and Northern Ireland adopt AI, the barriers they face and the opportunities they identify. Report forthcoming.
+- **Innovation and analytics.** Led Innovate UK projects on fair value and ESG analytics (£173,000), portfolio analytics and regulatory technology (£173,000) and retail analytics (£165,000).
 
-Grant figures below are full economic costs from direct research awards as PI or Co-I.
+## Funding and Publications
 
-**PhD Scholarships — Centre for Finance and Responsible Technology** (2025) | *£360K, Department of the Economy NI*
-- Three PhD scholarships to establish the Centre for Finance and Responsible Technology.
-- Two collaborative doctoral partnerships with local firms: Pytilia and Napier AI.
-- Building research capacity in computational approaches to financial regulation.
+{{< include ../sections/_grants_total.qmd >}}
 
-**AI-Driven Regulatory Compliance** (2024–2025) | *£100K, UKFin+ / UKRI*
-- Partnership with Funds Axis Ltd developing AI solutions for investment-management compliance.
-- Reducing regulatory burden through automated compliance monitoring.
+The publication record includes `r publication_summary`. The [complete CV](https://quinfer.github.io/resume/) lists publications, working papers and projects.
 
-**ESG Fair-Value Analytics Platform** (2022–2023) | *£173K, Innovate UK*
-- State-of-the-art financial data science and business analytics for ESG prediction.
+# Executive Education and Leadership
 
-**Regulatory Technology and Portfolio Analytics** (2021–2023) | *£173K, Innovate UK*
-- Econometrics and financial machine learning for regulatory and portfolio applications.
+- **Programme Lead**, Mini MBA in FinTech and Responsible AI, Ulster University (2026). Topics include model validation and the use of AI in finance and compliance.
+- **Co-founder and Chair**, Trading and Investment Group, Ulster University Business School (2026). Oversight of a student-run group supported by a £100,000 alumni donation in partnership with Innovation Ulster Ltd.
+- **Tech Sprint Mentor**, Financial Conduct Authority (2023–present).
+- **Programme Director**, MSc Quantitative Finance (2018–2022) and MSc Computational Finance & Trading (2014–2018), Queen's University Belfast.
+- **Co-founder**, Queen's Student Managed Fund (2012–2024).
 
-**AI Retail Analytics** (2018–2021) | *£165K, Innovate UK KTP*
-- Machine learning and predictive analytics for retail business optimisation with Pearl AI Ltd.
+# Education and Professional Credentials
 
-## Industry Advisory & Consulting
-- **Pytilia** - Collaborative Doctoral Partnership (PhD scholarship, £120K, 2025)
-- **Napier AI** - Collaborative Doctoral Partnership (PhD scholarship, £120K, 2025)
-- **Financial Conduct Authority** Tech Sprint Mentor (2023-present)
-- **Citigroup Belfast** - Anomaly detection for trading data (2022-2023)
-- **Multiple industry partnerships** - Computational approaches to financial regulation and compliance solutions
+{{< include ../sections/_education_core.md >}}
 
-# Education & Professional Credentials
+## Recognition
 
-```{r}
-credentials_industry <- tribble(
-  ~Qualification, ~Institution, ~Year, ~Relevance,
-  "Ph.D. Finance", "Queen's University Belfast", "2012", "Advanced quantitative finance research",
-  "MSc Artificial Intelligence", "Queen's University Belfast", "2025", "Cutting-edge AI applications in finance",
-  "MSc Quantitative Finance", "RMIT University Melbourne", "2006", "Advanced derivatives and risk management",
-  "Advanced Data Science Professional", "Royal Statistical Society", "2023", "Professional recognition in data science",
-  "Chartered Statistician", "Royal Statistical Society", "2019", "Professional statistical expertise"
-) |>
-  knitr::kable(
-    col.names = c("Qualification", "Institution", "Year", "Business Relevance"),
-    format = "pipe"
-  )
-```
+- Fellow of the Higher Education Academy.
+- First place, CFA European Quantitative Finance Awards (2018).
+- Queen's University Belfast Teaching Award (2016).
 
-# Key Achievements & Recognition
-
-## Awards & Recognition
-- **1st Place** - CFA European Quantitative Finance Awards (2018)
-- **Advanced Data Science Professional** - Royal Statistical Society (2023)
-- **Teaching Fellow** - Higher Education Authority (2012)
-
-## Research Impact
-- **17 peer-reviewed publications** in top-tier finance and technology journals
-- **~£1.18M in direct research awards** as PI or Co-I across 13 projects, from Department of the Economy NI, Innovate UK, UKFin+/UKRI, and industry partners, with additional industry co-funding through KTPs and collaborative doctoral partnerships
-- **International recognition** — invited speaker at major finance conferences
-
-## Leadership & Innovation
-- **Director** - Centre for Finance and Responsible Technology (September 2025–present)
-- **Co-founder** - Queen's Student Managed Fund (managing real investment portfolio)
-- **Programme Director** - MSc Quantitative Finance (2018-2022)
-
----
-
-## Working Papers (Selected)
-
-- Dai, Yongsheng, Quinn, Barry, Kearney, Fearghal, Wang, Hui. *Signal Amplification and Strategic Deterrence in Market Surveillance*. Working paper.
-- Dai, Yongsheng, Huang, Ji, Ren, Spence, Ivor, Rafferty, Karen, Quinn, Barry, Wang, Hui. *FMISD: Fine-grained Multi-Scale Modeling for Inexact Supervised Anomaly Detection of Time Series*. Revised manuscript resubmitted to *IEEE Transactions on Cybernetics* (ABS3) on 5 December 2026.
-- Hannon, James (Corresponding Author), French, Declan, Quinn, Barry, O'Hagan, Adrian. *Geospatial modeling of vehicle crime in Northern Ireland using computer vision to identify environmental factors*. Under revision.
-- Cochrane, Brandon, Bryan, Dominic, Quinn, Barry, Graham, Bryon, French, Declan (2026). *Flying the Flag: Cultural Expression as Territorial Demarcation*. IGPSJ Working Paper WP 02/26, Queen's University Belfast.
-- Quinn, Barry. *Hierarchical Flag Classification through Economic Domain Knowledge: A Vision Transformer Approach for Cultural Symbol Recognition*. Working paper.
-
----
-
-# Value Proposition for Industry
-
-## Immediate Impact Areas
-1. **AI-Driven Risk Management**: Leverage cutting-edge ML for enhanced risk analytics
-2. **Computational Approaches to Financial Regulation**: Develop data-driven compliance and monitoring solutions using advanced statistical and machine learning methods  
-3. **Market Intelligence**: Apply advanced analytics to trading and investment strategies
-4. **Strategic Innovation**: Bridge academic research with practical business applications
-
-## Unique Differentiators
-- **Proven Industry Track Record**: Real trading floor experience combined with academic rigor
-- **Research-to-Practice Pipeline**: Translate cutting-edge research into business solutions
-- **Regulatory Expertise**: Deep understanding of financial regulation and compliance
-- **Technology Leadership**: At forefront of AI/ML applications in finance
-
-**Available for**: Board positions, strategic consulting, research partnerships, executive roles in financial technology and computational approaches to financial regulation
+**Areas for collaboration** include research partnerships, strategic advice, board roles and executive education in financial technology and regulation.

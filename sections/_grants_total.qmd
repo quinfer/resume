@@ -1,10 +1,1 @@
-```{r}
-#| label: part-grants-total
-#| results: asis
-.grants <- read.csv("../data/Grant_income.csv", check.names = FALSE)
-cat(sprintf(
-  "**Total Research Income**: approximately %s in direct awards as PI or Co-I across %d projects.  \n",
-  scales::comma(sum(.grants$Amount, na.rm = TRUE), prefix = "£"),
-  nrow(.grants)
-))
-```
+**Research and consultancy income** — `r funding_summary`.

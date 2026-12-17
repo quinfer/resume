@@ -7,8 +7,9 @@ format:
     css: custom-styles.css
   pdf:
     documentclass: article
+    papersize: a4
     geometry:
-      - margin=1in
+      - margin=0.9in
     fontsize: 11pt
     linkcolor: blue
     urlcolor: blue
@@ -29,13 +30,15 @@ library(kableExtra)
 library(scales)
 ```
 
+{{< include ../sections/_profile_totals.qmd >}}
+
 # Contact Information
 
 {{< include ../sections/_contact.md >}}
 
 # Personal Statement
 
-Professor Barry Quinn is Professor of Finance & Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology. The Centre is guided by three pillars: statistical rigour and intellectual humility; practical industry relevance; and responsible algorithmic innovation.
+Professor Barry Quinn is Professor of Finance and Financial Technology at Ulster University Business School and Director of the Centre for Finance and Responsible Technology. The Centre is guided by three pillars: statistical rigour and intellectual humility; practical industry relevance; and responsible algorithmic innovation.
 
 Barry is a Chartered Statistician and views econometrics as an applied statistical science. His work combines applied econometrics and causal inference with trustworthy machine learning and computational approaches to produce decision-relevant evidence for markets, risk, market integrity, and regulatory compliance. In practice, that means making assumptions explicit, quantifying uncertainty, stress-testing results, and being clear about limits—so claims remain proportionate to evidence.
 
@@ -65,19 +68,15 @@ Before entering academia, Barry worked as a Liquidity Manager at Henderson Globa
 
 ## Working Papers (Selected)
 
-- Dai, Yongsheng, Quinn, Barry, Kearney, Fearghal, Wang, Hui. *Signal Amplification and Strategic Deterrence in Market Surveillance*. Working paper.
-- Dai, Yongsheng, Huang, Ji, Ren, Spence, Ivor, Rafferty, Karen, Quinn, Barry, Wang, Hui. *FMISD: Fine-grained Multi-Scale Modeling for Inexact Supervised Anomaly Detection of Time Series*. Revised manuscript resubmitted to *IEEE Transactions on Cybernetics* (ABS3) on 5 December 2026.
-- Quinn, Barry, Sheenan, Lisa, Zhang, Ying (Veronica). *Regulatory Reach or Regulatory Arbitrage? Basel III's Cross-Border Transmission Through Foreign Bank Subsidiaries*. Centre for Responsible Banking & Finance Working Paper 25-017.
-- Hannon, James (Corresponding Author), French, Declan, Quinn, Barry, O'Hagan, Adrian. *Geospatial modeling of vehicle crime in Northern Ireland using computer vision to identify environmental factors*. Under revision.
-- Cochrane, Brandon, Bryan, Dominic, Quinn, Barry, Graham, Bryon, French, Declan (2026). *Flying the Flag: Cultural Expression as Territorial Demarcation*. IGPSJ Working Paper WP 02/26, Queen's University Belfast.
+`r paste(grep("Signal Amplification|FMISD:|Regulatory Reach|Geospatial modeling|Flying the Flag", cv_items("working_papers"), value = TRUE), collapse = "\n\n")`
 
 ## PhD Supervision Excellence
 
-**Completed Supervisions (6):**
+**Completed Supervisions (`r length(cv_items("supervision_completed"))`):**
 
 {{< include ../sections/_supervision_completed.md >}}
 
-**Doctoral Supervision in Completion — Queen's University Belfast (6):**
+**Doctoral Supervision in Completion — Queen's University Belfast (`r length(cv_items("supervision_current"))`):**
 
 *Ongoing formal supervision of doctoral researchers registered at Queen's University Belfast.*
 

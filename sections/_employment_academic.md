@@ -1,5 +1,1 @@
-- **September 2025 - Present** — Director, Centre for Finance and Responsible Technology, Ulster University Business School
-- **June 2025 - Present** — Professor of Finance & Financial Technology, Ulster University Business School
-- **2020 - May 2025** — Senior Lecturer in Finance, Technology and Data Science, Queen's Management School
-- **2010 - 2020** — Lecturer, Department of Finance, Queen's Management School
-- **1998 - 2004** — Liquidity Manager, Henderson Global Investors (now part of Janus Henderson Investors), London
+`r paste(grep("Director, Centre|Professor of Finance|Senior Lecturer|Lecturer, Department|Liquidity Manager", cv_items("employment_full"), value = TRUE), collapse = "\n\n")`

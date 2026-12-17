@@ -1,0 +1,31 @@
+```{r}
+#| label: part-profile-totals
+#| include: false
+# Quarto runs this from src/. Each record starts a new, top-level list item.
+cv_items <- function(section) {
+  lines <- readLines(paste0("../sections/_", section, ".md"), encoding = "UTF-8")
+  records <- grep("^(- |[0-9]+[.] )", lines, value = TRUE)
+  stopifnot(length(records) > 0, !anyDuplicated(records))
+  records
+}
+
+papers <- cv_items("peer_reviewed_publications")
+reports <- cv_items("research_reports")
+packages <- cv_items("software_publications")
+rank_labels <- sub("^.*[(](ABS[0-9]+)[;)].*$", "\\1", papers)
+ranks <- rev(table(rank_labels[startsWith(rank_labels, "ABS")]))
+rank_text <- paste(paste(as.integer(ranks), names(ranks)), collapse = ", ")
+publication_summary <- sprintf(
+  "%d peer-reviewed papers (%s and %d without a listed rating), %d commissioned research reports and %d statistical software packages",
+  length(papers), rank_text, length(papers) - sum(ranks), length(reports), length(packages)
+)
+
+awards <- read.csv("../data/Grant_income.csv", check.names = FALSE)
+stopifnot(all(awards$Type %in% c("Research", "Consulting")), all(is.finite(awards$Amount)))
+gbp <- function(x) scales::comma(x, prefix = "£", accuracy = 1)
+funding_summary <- sprintf(
+  "%s across %d projects as PI or Co-I, comprising %s in research awards and %s in consultancy",
+  gbp(sum(awards$Amount)), nrow(awards), gbp(sum(awards$Amount[awards$Type == "Research"])),
+  gbp(sum(awards$Amount[awards$Type == "Consulting"]))
+)
+```

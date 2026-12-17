@@ -1,18 +1,7 @@
-# `sections/` — Shared content partials
+# Shared CV sections
 
-Included via Quarto `{{< include >}}` by the files in `src/`.
+The parent file in `src/` supplies the headings and includes these files with Quarto. The working directory for R is `src/`. Each view loads [the shared calculations](_profile_totals.qmd) after setup.
 
-## Convention
+Maintain the full [journal list](_peer_reviewed_publications.md), [employment record](_employment_full.md) and [working papers](_working_papers.md) in the source workspace. The academic extract selects from these lists. The [grant register](../data/Grant_income.csv) supplies the project list, selected awards and totals. Keep one record per top-level bullet or numbered item.
 
-- `_name.md` — pure markdown; no R chunks.
-- `_name.qmd` — contains R chunks that execute in the parent document's context.
-- Every partial is a **body block** only. It does **not** open with a header (`#` / `##`). The parent `src/*.qmd` file owns the document outline and writes the header immediately before the include, so each variant can choose its own heading text and level.
-- Relative paths inside partials (e.g. `read.csv("../data/Grant_income.csv")`) are resolved relative to the **parent** file's location at render time, which is `src/`.
-
-## What is shared vs. what is not
-
-The four CV variants in `src/` differ intentionally in register, audience, and depth. The partials here cover only the **factual spine** — items that must be identical across variants or the public record diverges. Editorial blocks (personal statement, executive summary, value proposition, teaching philosophy) remain inline in each variant because they are deliberately audience-specific.
-
-## Chunk-label rule
-
-R chunks inside partials are labelled with a `part-` prefix (e.g. `part-grants-table`) so they do not collide with inline chunks named `setup` or `tbl-*` in the parent file.
+See the [build instructions](../README.md) before reviewing a change.
