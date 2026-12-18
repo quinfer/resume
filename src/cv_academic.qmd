@@ -68,7 +68,7 @@ Before entering academia, Barry worked as a Liquidity Manager at Henderson Globa
 
 ## Working Papers (Selected)
 
-`r paste(grep("Signal Amplification|FMISD:|Regulatory Reach|Geospatial modeling|Flying the Flag", cv_items("working_papers"), value = TRUE), collapse = "\n\n")`
+`r paste(grep("Signal Amplification|FMISD:|Regulatory Reach|Geospatial modeling|Flying the Flag|How Does Climate Risk", cv_items("working_papers"), value = TRUE), collapse = "\n\n")`
 
 ## PhD Supervision Excellence
 

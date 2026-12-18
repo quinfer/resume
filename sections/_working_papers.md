@@ -24,7 +24,7 @@
 
 - Quinn, Barry, Gallagher, Ronan, Birem, AbderRaouf. *Board Composition and M&A Announcement Returns*. Working paper.
 
-- Quinn, Barry, Peng, Qiao (Olivia), Liu, Weilong. *Climate Risk and Credit Union Lending: Channel-Specific State Heterogeneity*. Working paper.
+- *How Does Climate Risk Become Credit Risk?* Joint work with Yassine Bakkar, Sami Ben Jabeur, Weilong Liu, Olivia Peng and Wenwen Sun. Submitted to the *Journal of Financial Stability* in December 2026.
 
 - Walker, Clive, Quinn, Barry. *Seeing New Crises Through Old Lenses: The Persistence of Editorial Frames in 130 Years of the Financial Times*. Working paper.
 
