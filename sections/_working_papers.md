@@ -24,7 +24,7 @@
 
 - Quinn, Barry, Gallagher, Ronan, Birem, AbderRaouf. *Board Composition and M&A Announcement Returns*. Working paper.
 
-- *How Does Climate Risk Become Credit Risk?* Joint work with Yassine Bakkar, Sami Ben Jabeur, Weilong Liu, Olivia Peng and Wenwen Sun. Submitted to the *Journal of Financial Stability* in December 2026.
+- Peng, Olivia, Bakkar, Yassine, Ben Jabeur, Sami, Quinn, Barry, Sun, Wenwen, Liu, Weilong (Corresponding Author). *How Does Climate Risk Become Credit Risk?* Submitted to the *Journal of Financial Stability* in December 2026.
 
 - Walker, Clive, Quinn, Barry. *Seeing New Crises Through Old Lenses: The Persistence of Editorial Frames in 130 Years of the Financial Times*. Working paper.
 
